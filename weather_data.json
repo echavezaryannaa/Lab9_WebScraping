@@ -1,0 +1,47 @@
+[
+    {
+        "timestamp": "2026-05-02 10:00:07",
+        "city": "manila",
+        "forecast_date": "2026-05-02",
+        "temperature": "30 \u00b0C",
+        "temperature_min": "27 \u00b0C",
+        "temperature_max": "35 \u00b0C",
+        "condition": "Sunny",
+        "wind": "9 km/h",
+        "humidity": "62%",
+        "pressure": "N/A",
+        "visibility": "N/A",
+        "dew_point": "N/A",
+        "feels_like": "34 \u00b0C"
+    },
+    {
+        "timestamp": "2026-05-02 10:00:07",
+        "city": "manila",
+        "forecast_date": "2026-05-03",
+        "temperature": "30 \u00b0C",
+        "temperature_min": "27 \u00b0C",
+        "temperature_max": "34 \u00b0C",
+        "condition": "Sunny",
+        "wind": "9 km/h",
+        "humidity": "62%",
+        "pressure": "N/A",
+        "visibility": "N/A",
+        "dew_point": "N/A",
+        "feels_like": "34 \u00b0C"
+    },
+    {
+        "timestamp": "2026-05-02 10:00:07",
+        "city": "manila",
+        "forecast_date": "2026-05-04",
+        "temperature": "30 \u00b0C",
+        "temperature_min": "27 \u00b0C",
+        "temperature_max": "35 \u00b0C",
+        "condition": "Sunny",
+        "wind": "9 km/h",
+        "humidity": "62%",
+        "pressure": "N/A",
+        "visibility": "N/A",
+        "dew_point": "N/A",
+        "feels_like": "34 \u00b0C"
+    }
+]
